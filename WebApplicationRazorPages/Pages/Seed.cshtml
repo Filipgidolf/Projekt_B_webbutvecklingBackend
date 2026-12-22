@@ -1,0 +1,19 @@
+@page
+@model SeedModel
+@{
+    ViewData["Title"] = "Seed";
+}
+<h1>@ViewData["Title"]</h1>
+<p>This is the seed page.</p>
+<form method="post" asp-page-handler="Seed">
+    <input type="number" asp-for="NumberOfUsersToSeed" />
+    <span asp-validation-for="NumberOfUsersToSeed" class="text-danger"></span>
+    <input type="checkbox" asp-for="RemoveSeeds" />
+    <button type="submit" class="btn btn-primary">Seed Data</button>
+</form>
+<div id="seedResult">
+    <p>Current count of friends in the database: @Model.NumberOfFriends</p>
+    <p>Current count of addresses in the database: @Model.NumberOfAddresses</p>
+    <p>Current count of pets in the database: @Model.NumberOfPets</p>
+    <p>Current count of quotes in the database: @Model.NumberOfQuotes</p>
+</div>
