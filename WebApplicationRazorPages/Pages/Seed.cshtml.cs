@@ -64,7 +64,7 @@ namespace WebApplicationRazorPages.Pages
                     await _AdminService.RemoveSeedAsync(false);
                 }
                 await _AdminService.SeedAsync(NumberOfUsersToSeed);
-                return RedirectToPage("/Index");
+                return RedirectToPage("/Seed");
             }
             return Page();
         }
